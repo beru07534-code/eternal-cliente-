@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "abeja",
+  "version": "${version}",
+  "name": "Eternal Cliente",
+  "description": "Cliente con menu en columnas, ElytraFly, AutoTotem, Sprint y Fullbright.",
+  "authors": ["tu_nombre"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["abeja.client.AbejaClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
